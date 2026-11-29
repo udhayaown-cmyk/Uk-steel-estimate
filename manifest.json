@@ -1,0 +1,15 @@
+{
+  "name": "UK TMT Steel Estimate",
+  "short_name": "UK TMT Estimate",
+  "description": "Offline steel quotation calculator for TMT brands, sizes, bundles and rods",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f6fa",
+  "theme_color": "#10263e",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
